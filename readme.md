@@ -213,6 +213,4 @@ Cloud deployment
 
 This project demonstrates a complete, production-oriented machine learning system for cryptocurrency volatility prediction. It follows best practices in data science, model deployment, and API design, making it suitable for real-world use cases and further extension.
 
----
-
 
